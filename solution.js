@@ -98,17 +98,17 @@ console.log(findEvenNumbers([1, 2, 3, 4, 5, 6]));
 
 // Problem 8: Capitalize First Letter of Each Word
 // Write a function that capitalizes the first letter of each word in a string.
-const capitalizedWords = (string) => {
+const capitalizeWords = (string) => {
     const words = string.split(' ')
     const capitalizedWords = []
     for (const word of words) {
-        const capitalizedWord = word[0].toUpperCase() + word.slice(1)
-        capitalizedWords.push(capitalizedWord)
+        const capitalWord = word[0].toUpperCase() + word.slice(1)
+        capitalizedWords.push(capitalWord)
     }
     return capitalizedWords.join(' ')
 }
 
-console.log(capitalizedWords('hello world'));
+console.log(capitalizeWords('hello world'));
 
 
 
