@@ -43,13 +43,13 @@ console.log(checkPalindrome('hello'));
 // Problem 4: Find the Maximum Number
 // Write a function that takes an array of numbers and returns the largest number.
 const findMax = (numbers) => {
-    let max = 0
+    let max = -999999
     for (const number of numbers) {
         if (number > max) max = number
     }
     return max
 }
-console.log(findMax([5, 1, 9, 3]));
+console.log(findMax([-50, 1, 9, 3]));
 
 
 
